@@ -1,0 +1,3 @@
+title: bannerHome
+renderType: freemarker
+templateScript: /vassnolia/templates/components/bannerHome.ftl
