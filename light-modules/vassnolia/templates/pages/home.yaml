@@ -1,0 +1,12 @@
+title: HomePage
+renderType: freemarker
+templateScript: /vassnolia/templates/pages/home.ftl
+visible: true
+
+areas:
+  body:
+    title: Body
+    type: list
+    availableComponents:
+      bannerHome:
+        id: vassnolia:components/bannerHome
