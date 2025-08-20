@@ -1,0 +1,10 @@
+templateScript: /vassnolia-module/templates/pages/dummy-page.ftl
+renderType: freemarker
+visible: true
+dialog: vassnolia-module:pages/dummy-page-properties
+areas:
+  main:
+    renderType: freemarker
+    availableComponents:
+      dummy-component:
+        id: vassnolia-module:components/dummy-component

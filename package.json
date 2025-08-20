@@ -1,0 +1,31 @@
+{
+  "name": "light-modules",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "mgnl": "mgnl",
+    "create:lm": "mgnl create-light-module",
+    "create:cmp": "mgnl create-component",
+
+    "create:page": "mgnl create-page",
+    "create:ct": "mgnl create-content-type",
+    "create:rest": "mgnl create-rest-endpoint",
+
+    
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@magnolia/cli-create-block-plugin": "^1.0.1",
+    "@magnolia/cli-create-component-plugin": "^1.2.1",
+    "@magnolia/cli-create-content-type-plugin": "^1.1.0",
+    "@magnolia/cli-create-light-module-plugin": "^1.0.2",
+    "@magnolia/cli-create-page-plugin": "^1.2.1",
+    "@magnolia/cli-create-rest-endpoint-plugin": "^1.0.0",
+    "@magnolia/cli-freemarker-prototypes": "^1.1.0"
+  }
+}
