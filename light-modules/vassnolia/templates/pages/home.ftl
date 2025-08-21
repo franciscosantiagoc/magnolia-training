@@ -6,6 +6,16 @@
     <script src="${ctx.contextPath!""}/.resources/vassnolia/webresources/css/bootstrap.min.js" ></script>
 </head>
 <body>
-    [@cms.area name="body" /]
+    <main class="container mt-4">
+        <div class="row">
+            <div class="col">
+                [@cms.area name="body" /]
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-6"></div>
+            <div class="col-6"></div>
+        </div>
+    </main>
 </body>
 </html>

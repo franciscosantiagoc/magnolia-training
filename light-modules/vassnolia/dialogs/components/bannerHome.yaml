@@ -1,0 +1,15 @@
+form:
+  properties:
+    title:
+      $type: textField
+      label: Titulo
+      required: true
+    subtitle:
+      $type: textField
+      label: Subtitulo
+      required: true
+    description:
+      $type: richTextField
+      label: Descripcion
+      required: false
+    

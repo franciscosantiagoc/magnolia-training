@@ -1,3 +1,13 @@
 title: bannerHome
 renderType: freemarker
 templateScript: /vassnolia/templates/components/bannerHome.ftl
+dialog: vassnolia:components/bannerHome
+
+areas:
+  anchor:
+    editable: true
+    title: Anchor
+    type: list
+    availableComponents:
+      bannerHome:
+        id: vassnolia:components/btnAnchor

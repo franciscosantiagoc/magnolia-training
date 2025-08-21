@@ -1,0 +1,4 @@
+title: btnAnchor
+renderType: freemarker
+templateScript: /vassnolia/templates/components/btnAnchor.ftl
+dialog: vassnolia:components/btnAnchor
