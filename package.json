@@ -12,7 +12,12 @@
     "create:ct": "mgnl create-content-type",
     "create:rest": "mgnl create-rest-endpoint",
 
-    
+    "dev": "gulp build && gulp watch",
+    "build": "gulp build",
+    "watch": "gulp watchDev",
+    "build:min": "gulp buildMin",
+    "watch:min": "gulp watchMin",
+    "clean": "gulp clean",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -26,6 +31,18 @@
     "@magnolia/cli-create-light-module-plugin": "^1.0.2",
     "@magnolia/cli-create-page-plugin": "^1.2.1",
     "@magnolia/cli-create-rest-endpoint-plugin": "^1.0.0",
-    "@magnolia/cli-freemarker-prototypes": "^1.1.0"
+    "@magnolia/cli-freemarker-prototypes": "^1.1.0",
+
+    "del": "^7.1.0",
+    "gulp": "^4.0.2",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-if": "^3.0.0",
+    "gulp-rename": "^2.0.0",
+    "gulp-sass": "^5.1.0",
+    "gulp-sourcemaps": "^3.0.0",
+    "gulp-uglify": "^3.0.2",
+    "sass": "^1.77.0",
+    "through2": "^4.0.2"
   }
 }

@@ -1,0 +1,1 @@
+{"version":3,"sources":["styles/settings/_colors.scss"],"names":[],"mappings":"AAAA;EACI;EACA","file":"main.css","sourcesContent":["* {\r\n    box-sizing: border-box;\r\n    padding: 10px;\r\n}"]}
