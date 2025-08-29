@@ -1,4 +1,5 @@
 title: HomePage
+type: page
 renderType: freemarker
 templateScript: /vassnolia/templates/pages/home.ftl
 visible: true

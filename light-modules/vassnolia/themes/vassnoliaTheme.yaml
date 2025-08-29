@@ -1,0 +1,19 @@
+name: vassnoliaTheme
+label: Vassnolia Theme
+cssFiles:
+  bootstrap:
+    link: /.resources/vassnolia/webresources/css/bootstrap.min.css
+    media: all
+    addFingerPrint: true
+  main: 
+    link: /.resources/vassnolia/webresources/css/main.css
+    media: all
+    addFingerPrint: true
+
+jsFiles:
+  bootstrap:
+    link: /.resources/vassnolia/webresources/js/bootstrap.min.js
+    defer: true
+  main:
+    link: /.resources/vassnolia/webresources/js/main.js
+    defer: true

@@ -1,0 +1,11 @@
+templates:
+  class: info.magnolia.module.site.templates.ReferencingPrototypeTemplateSettings
+  prototypeId: vassnolia:pages/prototype
+  availability:
+    templates:
+      home:
+        id: vassnolia:pages/home
+    enableAllWithRenderType:
+      freemarker: freemarker
+theme:
+  name: vassnoliaTheme

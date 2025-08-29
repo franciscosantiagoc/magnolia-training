@@ -1,0 +1,3 @@
+name: vassnolia-module
+version: 1.0.0
+versionHandler: com.vassnolia.magnolia.setup.VassnoliaModuleVersionHandler

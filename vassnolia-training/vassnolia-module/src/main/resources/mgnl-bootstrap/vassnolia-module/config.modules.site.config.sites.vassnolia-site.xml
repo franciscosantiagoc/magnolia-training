@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sv:node xmlns:sv="http://www.jcp.org/jcr/sv/1.0"
+	sv:name="vassnolia-site">
+	<sv:property sv:name="jcr:primaryType" sv:type="Name">
+		<sv:value>mgnl:content</sv:value>
+	</sv:property>
+	<sv:property sv:name="class" sv:type="String">
+		<sv:value>info.magnolia.cms.core.PathBasedSiteDefinition</sv:value>
+	</sv:property>
+	<sv:property sv:name="theme" sv:type="String">
+    <sv:value>vassnoliaTheme</sv:value>
+  </sv:property>
+
+	<sv:node sv:name="mappings">
+		<sv:property sv:name="jcr:primaryType" sv:type="Name">
+			<sv:value>mgnl:contentNode</sv:value>
+		</sv:property>
+		<sv:node sv:name="0">
+			<sv:property sv:name="jcr:primaryType" sv:type="Name">
+				<sv:value>mgnl:contentNode</sv:value>
+			</sv:property>
+			<sv:property sv:name="value" sv:type="String">
+				<sv:value>/es</sv:value>
+			</sv:property>
+		</sv:node>
+		<sv:node sv:name="1">
+			<sv:property sv:name="jcr:primaryType" sv:type="Name">
+				<sv:value>mgnl:contentNode</sv:value>
+			</sv:property>
+			<sv:property sv:name="value" sv:type="String">
+				<sv:value>/en</sv:value>
+			</sv:property>
+		</sv:node>
+		<sv:node sv:name="2">
+			<sv:property sv:name="jcr:primaryType" sv:type="Name">
+				<sv:value>mgnl:contentNode</sv:value>
+			</sv:property>
+			<sv:property sv:name="value" sv:type="String">
+				<sv:value>/fr</sv:value>
+			</sv:property>
+		</sv:node>
+	</sv:node>
+
+	<!-- i18n: multi-valor (es, en, fr) -->
+	<sv:node sv:name="i18n">
+		<sv:property sv:name="jcr:primaryType" sv:type="Name">
+			<sv:value>mgnl:contentNode</sv:value>
+		</sv:property>
+		<sv:property sv:name="locales" sv:type="String"
+			sv:multiple="true">
+			<sv:value>es</sv:value>
+			<sv:value>en</sv:value>
+			<sv:value>fr</sv:value>
+		</sv:property>
+	</sv:node>
+
+</sv:node>

@@ -1,0 +1,13 @@
+mappings:
+  vassnoliaEs:
+    class: info.magnolia.site.definition.MappingDefinition
+    pattern: ^/es/.*            # tu página es website:/es/home
+    site: vassnolia-site
+  vassnoliaEn:
+    class: info.magnolia.site.definition.MappingDefinition
+    pattern: ^/en/.*            # tu página es website:/es/home
+    site: vassnolia-site
+  vassnoliaFr:
+    class: info.magnolia.site.definition.MappingDefinition
+    pattern: ^/fr/.*
+    site: vassnolia-site
